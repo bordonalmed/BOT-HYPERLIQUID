@@ -29,3 +29,5 @@ servidor_ip.txt
 venv/
 otimizacao_frequencia_resultado.txt
 melhor_config_frequencia.json
+# dados locais das skills day-trader (config, carteira, e-mail da SEC)
+trader/
